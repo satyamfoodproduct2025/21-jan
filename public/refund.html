@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Refund & Cancellation Policy | Drishti Digital Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #f59e0b;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --gray: #64748b;
+            --success: #10b981;
+            --danger: #ef4444;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background: var(--light); color: var(--primary); min-width: 1200px; }
+        
+        nav {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .nav-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover { color: var(--accent); }
+
+        .page-header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e3a5f 100%);
+            color: white;
+            padding: 60px 5%;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .page-header p {
+            opacity: 0.9;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 50px;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .content h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--accent);
+        }
+        .content h2:first-child { margin-top: 0; }
+        .content p {
+            color: var(--gray);
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .content ul {
+            margin: 15px 0 15px 25px;
+            color: var(--gray);
+        }
+        .content li {
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+        .content strong {
+            color: var(--primary);
+        }
+
+        .highlight-box {
+            background: #fef3c7;
+            border-left: 4px solid var(--accent);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlight-box.success {
+            background: #ecfdf5;
+            border-left-color: var(--success);
+        }
+        .highlight-box.danger {
+            background: #fef2f2;
+            border-left-color: var(--danger);
+        }
+
+        .refund-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .refund-table th, .refund-table td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #e2e8f0;
+        }
+        .refund-table th {
+            background: var(--primary);
+            color: white;
+            font-weight: 600;
+        }
+        .refund-table tr:nth-child(even) {
+            background: var(--light);
+        }
+        .refund-table .refund-percent {
+            color: var(--success);
+            font-weight: 700;
+        }
+        .refund-table .no-refund {
+            color: var(--danger);
+            font-weight: 700;
+        }
+
+        .steps-box {
+            background: var(--light);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        .step:last-child { margin-bottom: 0; }
+        .step-number {
+            background: var(--accent);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        .step-content h4 {
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        .step-content p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/" class="logo">DRISHTI<span>LIBRARY</span></a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/terms">Terms</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/refund">Refund</a>
+            <a href="/#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1><i class="fa fa-rotate-left"></i> Refund & Cancellation Policy</h1>
+        <p>Last updated: January 2026</p>
+    </div>
+
+    <div class="content">
+        <h2>1. Overview</h2>
+        <p>At <strong>Drishti Digital Library</strong>, we strive to provide the best self-study experience. We understand that circumstances may change, and you may need to cancel your membership. This policy outlines our refund and cancellation procedures.</p>
+        
+        <div class="highlight-box">
+            <strong>Important:</strong> Please read this policy carefully before making any payment. By making a payment, you agree to the terms outlined in this refund policy.
+        </div>
+
+        <h2>2. Cancellation Policy</h2>
+        <p>You may cancel your membership under the following conditions:</p>
+        <ul>
+            <li>Cancellation requests must be submitted in writing (email or written application)</li>
+            <li>Cancellation will be effective from the date of request approval</li>
+            <li>No cancellation is allowed after 50% of the membership period has elapsed</li>
+            <li>Unused days will be calculated from the cancellation approval date</li>
+        </ul>
+
+        <h2>3. Refund Schedule</h2>
+        <p>Refunds are processed based on when the cancellation request is received:</p>
+        
+        <table class="refund-table">
+            <thead>
+                <tr>
+                    <th>Cancellation Request Timing</th>
+                    <th>Refund Amount</th>
+                    <th>Processing Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Within 24 hours of payment (before first use)</td>
+                    <td class="refund-percent">100% Refund</td>
+                    <td>5-7 business days</td>
+                </tr>
+                <tr>
+                    <td>Within 3 days of joining</td>
+                    <td class="refund-percent">85% Refund</td>
+                    <td>7-10 business days</td>
+                </tr>
+                <tr>
+                    <td>Within 7 days of joining</td>
+                    <td class="refund-percent">70% Refund</td>
+                    <td>7-10 business days</td>
+                </tr>
+                <tr>
+                    <td>Within 15 days of joining</td>
+                    <td class="refund-percent">50% Refund</td>
+                    <td>10-15 business days</td>
+                </tr>
+                <tr>
+                    <td>After 15 days but before 50% period</td>
+                    <td class="refund-percent">Pro-rata Refund (minus 20% admin fee)</td>
+                    <td>10-15 business days</td>
+                </tr>
+                <tr>
+                    <td>After 50% of membership period</td>
+                    <td class="no-refund">No Refund</td>
+                    <td>N/A</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>4. Non-Refundable Cases</h2>
+        <div class="highlight-box danger">
+            <strong>Refunds will NOT be provided in the following cases:</strong>
+        </div>
+        <ul>
+            <li>Membership terminated due to violation of library rules</li>
+            <li>Cancellation request after 50% of membership period</li>
+            <li>Registration/admission fees (if any)</li>
+            <li>Security deposit (refundable only upon membership completion)</li>
+            <li>Promotional or discounted memberships (unless specified otherwise)</li>
+            <li>If the member has received any disciplinary warnings</li>
+        </ul>
+
+        <h2>5. Refund Process</h2>
+        <p>To request a refund, please follow these steps:</p>
+        
+        <div class="steps-box">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h4>Submit Request</h4>
+                    <p>Send an email to refund@drishtilibrary.com or submit a written application at our center with your membership details and reason for cancellation.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h4>Verification</h4>
+                    <p>Our team will verify your membership details, attendance records, and calculate the refund amount as per the policy.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h4>Approval</h4>
+                    <p>You will receive an email confirmation with the approved refund amount within 2-3 business days.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h4>Refund Processing</h4>
+                    <p>Refund will be processed to the original payment method. For online payments, refund will be credited to the same account/card used for payment.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>6. Refund Methods</h2>
+        <p>Refunds will be processed through the following methods based on your original payment:</p>
+        <ul>
+            <li><strong>Online Payments (UPI/Cards/Net Banking):</strong> Refund to original payment source via Cashfree</li>
+            <li><strong>Cash Payments:</strong> Bank transfer (NEFT/IMPS) to your provided bank account</li>
+            <li><strong>Bank Transfer:</strong> Refund to the same bank account</li>
+        </ul>
+        <p><strong>Note:</strong> Any payment gateway charges or bank charges will be deducted from the refund amount.</p>
+
+        <h2>7. Special Circumstances</h2>
+        <div class="highlight-box success">
+            <strong>Full refund may be considered in exceptional circumstances:</strong>
+        </div>
+        <ul>
+            <li><strong>Medical Emergency:</strong> Prolonged illness requiring hospitalization (with medical certificate)</li>
+            <li><strong>Relocation:</strong> Permanent relocation to another city (with proof)</li>
+            <li><strong>Service Disruption:</strong> Extended closure of library (more than 7 consecutive days) due to our fault</li>
+            <li><strong>Natural Disasters:</strong> Government-mandated closures due to natural disasters or pandemics</li>
+        </ul>
+        <p>Such requests will be reviewed on a case-by-case basis by our management team.</p>
+
+        <h2>8. Shift/Plan Changes</h2>
+        <p>Instead of cancellation, you may request to:</p>
+        <ul>
+            <li><strong>Change Shift:</strong> Switch to a different time slot (subject to availability, no additional charges)</li>
+            <li><strong>Upgrade Plan:</strong> Upgrade to a higher plan by paying the difference</li>
+            <li><strong>Pause Membership:</strong> Freeze membership for up to 15 days (once per membership term)</li>
+            <li><strong>Transfer:</strong> Transfer remaining days to a family member (with valid documentation)</li>
+        </ul>
+
+        <h2>9. Failed Transactions</h2>
+        <p>In case of failed transactions where amount is debited:</p>
+        <ul>
+            <li>Amount will be automatically refunded within 5-7 business days</li>
+            <li>If not received, please contact us with transaction details</li>
+            <li>We will coordinate with Cashfree to resolve the issue</li>
+        </ul>
+
+        <h2>10. Dispute Resolution</h2>
+        <p>If you are not satisfied with our refund decision:</p>
+        <ul>
+            <li>Email your concern to grievance@drishtilibrary.com</li>
+            <li>Our grievance officer will review and respond within 7 business days</li>
+            <li>Final decision will be communicated in writing</li>
+        </ul>
+
+        <h2>11. Contact for Refunds</h2>
+        <p>For all refund-related queries, please contact:</p>
+        <ul>
+            <li><strong>Email:</strong> refund@drishtilibrary.com</li>
+            <li><strong>Phone:</strong> +91 98765 43210 (Mon-Sat, 10 AM - 6 PM)</li>
+            <li><strong>WhatsApp:</strong> +91 98765 43210</li>
+            <li><strong>Address:</strong> Drishti Digital Library, Main Road, Jamshedpur, Jharkhand - 831001</li>
+        </ul>
+
+        <h2>12. Policy Updates</h2>
+        <p>We reserve the right to modify this refund policy at any time. Changes will be effective immediately upon posting on our website. The policy applicable at the time of your payment will govern your refund request.</p>
+
+        <div class="highlight-box">
+            <strong>Questions?</strong> If you have any questions about our refund policy, please don't hesitate to contact us before making a payment. We're here to help!
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Drishti Digital Library. All Rights Reserved.</p>
+        <p style="margin-top: 10px;">
+            <a href="/">Home</a> | 
+            <a href="/terms">Terms</a> | 
+            <a href="/privacy">Privacy</a> | 
+            <a href="/refund">Refund</a>
+        </p>
+    </footer>
+</body>
+</html>
